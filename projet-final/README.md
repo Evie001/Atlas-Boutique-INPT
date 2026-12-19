@@ -77,3 +77,7 @@ Les scénarios utilisent des bases de secours à noms uniques. Seules les copies
 ## Méthode et transparence
 
 Le sujet provient du chapitre 6 du cours de N. Kerzazi, pages 210 à 219. Les données sont entièrement synthétiques. L’assistant OpenAI Codex a servi à concevoir le modèle, écrire les scripts, générer les documents et conduire les essais sur SQL Server. Les résultats d’exécution fournis distinguent les mesures des objectifs d’exploitation. Cette archive présente les fichiers du projet. Elle ne contient pas d’historique Git ni d’attribution individuelle des contributions.
+
+## Tableau de bord
+
+Après extraction de l’archive, ouvrir [index.html](docs/interface/index.html) dans un navigateur. Cette interface hors ligne présente un instantané des vues SQL vVentes et vStocks et des résultats de la démonstration. Elle ne se connecte pas au serveur.
