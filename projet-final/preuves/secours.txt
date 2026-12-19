@@ -1,0 +1,50 @@
+﻿Changed database context to 'master'.
+C:\Program Files\Microsoft SQL Server\MSSQL17.MSSQLSERVER\MSSQL\Backup\AtlasSecours_64408276A5B04A17AC50C385341F0295.bak
+C:\Program Files\Microsoft SQL Server\MSSQL17.MSSQLSERVER\MSSQL\Backup\AtlasBase_64408276A5B04A17AC50C385341F0295.bak
+C:\Program Files\Microsoft SQL Server\MSSQL17.MSSQLSERVER\MSSQL\Backup\AtlasDelta_64408276A5B04A17AC50C385341F0295.dif
+C:\Program Files\Microsoft SQL Server\MSSQL17.MSSQLSERVER\MSSQL\Backup\AtlasFin_64408276A5B04A17AC50C385341F0295.trn
+Processed 728 pages for database 'AtlasBoutique', file 'Atlas_Primary' on file 1.
+Processed 11864 pages for database 'AtlasBoutique', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasBoutique', file 'Atlas_Log' on file 1.
+BACKUP DATABASE successfully processed 12593 pages in 0.942 seconds (104.433 MB/sec).
+Processed 728 pages for database 'AtlasExercice_64408276A5B04A17AC50C385341F0295', file 'Atlas_Primary' on file 1.
+Processed 11864 pages for database 'AtlasExercice_64408276A5B04A17AC50C385341F0295', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasExercice_64408276A5B04A17AC50C385341F0295', file 'Atlas_Log' on file 1.
+RESTORE DATABASE successfully processed 12593 pages in 3.811 seconds (25.813 MB/sec).
+Processed 736 pages for database 'AtlasExercice_64408276A5B04A17AC50C385341F0295', file 'Atlas_Primary' on file 1.
+Processed 11864 pages for database 'AtlasExercice_64408276A5B04A17AC50C385341F0295', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasExercice_64408276A5B04A17AC50C385341F0295', file 'Atlas_Log' on file 1.
+BACKUP DATABASE successfully processed 12601 pages in 0.449 seconds (219.240 MB/sec).
+Processed 96 pages for database 'AtlasExercice_64408276A5B04A17AC50C385341F0295', file 'Atlas_Primary' on file 1.
+Processed 16 pages for database 'AtlasExercice_64408276A5B04A17AC50C385341F0295', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasExercice_64408276A5B04A17AC50C385341F0295', file 'Atlas_Log' on file 1.
+BACKUP DATABASE WITH DIFFERENTIAL successfully processed 113 pages in 0.090 seconds (9.738 MB/sec).
+Processed 13 pages for database 'AtlasExercice_64408276A5B04A17AC50C385341F0295', file 'Atlas_Log' on file 1.
+BACKUP LOG successfully processed 13 pages in 0.017 seconds (5.801 MB/sec).
+Processed 736 pages for database 'AtlasSecours1_64408276A5B04A17AC50C385341F0295', file 'Atlas_Primary' on file 1.
+Processed 11864 pages for database 'AtlasSecours1_64408276A5B04A17AC50C385341F0295', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasSecours1_64408276A5B04A17AC50C385341F0295', file 'Atlas_Log' on file 1.
+RESTORE DATABASE successfully processed 12601 pages in 6.772 seconds (14.536 MB/sec).
+Processed 96 pages for database 'AtlasSecours1_64408276A5B04A17AC50C385341F0295', file 'Atlas_Primary' on file 1.
+Processed 16 pages for database 'AtlasSecours1_64408276A5B04A17AC50C385341F0295', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasSecours1_64408276A5B04A17AC50C385341F0295', file 'Atlas_Log' on file 1.
+RESTORE DATABASE successfully processed 113 pages in 4.860 seconds (0.180 MB/sec).
+Processed 0 pages for database 'AtlasSecours1_64408276A5B04A17AC50C385341F0295', file 'Atlas_Primary' on file 1.
+Processed 0 pages for database 'AtlasSecours1_64408276A5B04A17AC50C385341F0295', file 'Atlas_Data' on file 1.
+Processed 13 pages for database 'AtlasSecours1_64408276A5B04A17AC50C385341F0295', file 'Atlas_Log' on file 1.
+RESTORE LOG successfully processed 13 pages in 0.014 seconds (7.045 MB/sec).
+Scenario Temoins Restauration_ms AvecControles_ms
+-------- ------- --------------- ----------------
+2 3 13811 19341
+Processed 736 pages for database 'AtlasSecours2_64408276A5B04A17AC50C385341F0295', file 'Atlas_Primary' on file 1.
+Processed 11864 pages for database 'AtlasSecours2_64408276A5B04A17AC50C385341F0295', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasSecours2_64408276A5B04A17AC50C385341F0295', file 'Atlas_Log' on file 1.
+RESTORE DATABASE successfully processed 12601 pages in 5.945 seconds (16.558 MB/sec).
+Processed 96 pages for database 'AtlasSecours2_64408276A5B04A17AC50C385341F0295', file 'Atlas_Primary' on file 1.
+Processed 16 pages for database 'AtlasSecours2_64408276A5B04A17AC50C385341F0295', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasSecours2_64408276A5B04A17AC50C385341F0295', file 'Atlas_Log' on file 1.
+RESTORE DATABASE successfully processed 113 pages in 5.874 seconds (0.149 MB/sec).
+Scenario Temoins Restauration_ms AvecControles_ms
+-------- ------- --------------- ----------------
+3 2 13843 18586
+OK - simulations terminees et copies temporaires retirees

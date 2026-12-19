@@ -1,0 +1,52 @@
+﻿RG14 OK - 36,11 MAD
+RG30 OK - alerte stricte
+RG11 OK - deux prix modifies
+RG05 OK - tarif initial conserve
+RG15 OK - refus sans effet
+RG16 OK - solde 26,11
+RG20 OK - cloture au second colis
+RG10 OK - deux colis
+Ancien Nouveau ModifieLe Auteur
+------ ------- --------- ------
+NULL ATTENTE 2026-12-19 14:10:27 dbo
+ATTENTE PAYEE 2026-12-19 14:10:27 dbo
+PAYEE PREPAREE 2026-12-19 14:10:27 dbo
+PREPAREE EXPEDIEE 2026-12-19 14:10:27 dbo
+EXPEDIEE LIVREE 2026-12-19 14:10:27 dbo
+RG08 OK - quatre mouvements
+Id CommandeLe Statut TotalTTC NetPaye
+-- ---------- ------ -------- -------
+100003 2026-12-19 14:10:27 LIVREE 36.11 31.11
+CommandeId Ancien Nouveau ModifieLe
+---------- ------ ------- ---------
+100003 NULL ATTENTE 2026-12-19 14:10:27
+100003 ATTENTE PAYEE 2026-12-19 14:10:27
+100003 PAYEE PREPAREE 2026-12-19 14:10:27
+100003 PREPAREE EXPEDIEE 2026-12-19 14:10:27
+100003 EXPEDIEE LIVREE 2026-12-19 14:10:27
+CommandeId Transporteur Suivi ExpedieLe LivreLe
+---------- ------------ ----- --------- -------
+100003 Atlas Express DEMO-1 2026-12-19 14:10:27 2026-12-19 14:10:27
+100003 Atlas Express DEMO-2 2026-12-19 14:10:27 2026-12-19 14:10:27
+RG02 OK - 30 categories
+RG09 OK - liste blanche
+RG12 OK - stock restitue
+RG01 OK - refus 2627
+RG03 OK - refus 51003
+RG04 OK - refus 51001
+RG04 OK - refus 51002
+RG07 OK - refus 51007
+RG13 OK - refus 51001
+RG17 OK - refus 51006
+RG18 OK - refus 2627
+RG19 OK - refus 51005
+RG21 OK - refus 51005
+RG22 OK - refus 51006
+RG23 OK - refus 51005
+RG24 OK - refus 51008
+RG25 OK - refus 51003
+RG26 OK - refus 51005
+RG27 OK - refus 2627
+RG28 OK - refus 547
+RG29 OK - refus 51004
+RG06 OK - refus 51003

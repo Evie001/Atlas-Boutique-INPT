@@ -1,0 +1,221 @@
+Q01 • 600 lignes (extrait limité à 5)
+Mois Id Nom CA Precedent EvolutionPct
+---- -- --- -- --------- ------------
+2024-01-01 6 Carnets 154119.18 NULL NULL
+2024-01-01 7 Stylos 164337.25 NULL NULL
+2024-01-01 8 Classeurs 165107.18 NULL NULL
+2024-01-01 9 Trousses 178623.79 NULL NULL
+2024-01-01 10 Agendas 162946.87 NULL NULL
+
+Q02 • 24 lignes (extrait limité à 5)
+Mois CA MoyenneMobile
+---- -- -------------
+2024-01-31 4395606.81 4395606.81
+2024-02-29 4078152.69 4236879.75
+2024-03-31 4354382.40 4276047.30
+2024-04-30 4224334.32 4218956.47
+2024-05-31 4348976.88 4309231.20
+
+Q03 • 10 lignes (extrait limité à 5)
+Reference Nom Unites CA
+--------- --- ------ --
+AT-0020 Cerfs-volants · Sable 1 516 226565.28
+AT-0005 Agendas · Sable 1 510 65116.80
+AT-0009 Bougies · Sable 1 508 107045.76
+AT-0017 Jeux de société · Sable 1 496 186892.80
+AT-0002 Stylos · Sable 1 495 32373.00
+
+Q04 • 20 lignes (extrait limité à 5)
+Id Reference Nom Actif
+-- --------- --- -----
+1981 AT-1981 Lampes · Jade 20 1
+1982 AT-1982 Coussins · Jade 20 1
+1983 AT-1983 Tapis · Jade 20 1
+1984 AT-1984 Bougies · Jade 20 1
+1985 AT-1985 Rideaux · Jade 20 1
+
+Q05 • 1753 lignes (extrait limité à 5)
+Id Nom DerniereCommande
+-- --- ----------------
+9801 Anas Idrissi NULL
+9802 Amine Idrissi NULL
+9803 Leïla Idrissi NULL
+9804 Nora Idrissi NULL
+9805 Youssef Idrissi NULL
+
+Q06 • 9700 lignes (extrait limité à 5)
+ClientId Paniers PanierMoyen
+-------- ------- -----------
+1 1 44.64
+2 1 89.28
+3 1 44.64
+4 1 44.64
+5 1 44.64
+
+Q07 • 3 lignes (extrait limité à 5)
+Transporteur Colis HeuresMoyennes
+------------ ----- --------------
+Atlas Express 30494 56.11
+Rif Colis 30494 68.11
+Sud Transit 30495 80.11
+
+Q08 • 134 lignes (extrait limité à 5)
+Reference Nom Stock Seuil Manque
+--------- --- ----- ----- ------
+AT-0250 Nappes · Atlas 3 0 24 24
+AT-0581 Lampes · Jade 6 1 25 24
+AT-0500 Nappes · Jade 5 0 22 22
+AT-0831 Lampes · Atlas 9 1 23 22
+AT-1162 Valises · Azur 12 2 24 22
+
+Q09 • 9700 lignes (extrait limité à 5)
+Rang ClientId CA PartPct PartCumuleePct
+---- -------- -- ------- --------------
+1 3427 18941.57 .0183 .0183
+2 8512 18847.41 .0182 .0364
+3 1381 18746.37 .0181 .0545
+4 1169 18649.48 .0180 .0724
+5 1453 18615.48 .0179 .0904
+
+Q10 • 30 lignes (extrait limité à 5)
+Id Niveau Chemin
+-- ------ ------
+1 0 Bureau
+10 1 Bureau / Agendas
+6 1 Bureau / Carnets
+8 1 Bureau / Classeurs
+7 1 Bureau / Stylos
+
+Q11 • 75 lignes (extrait limité à 5)
+CategorieId Position ProduitId CA
+----------- -------- --------- --
+6 1 1 159588.00
+6 2 1276 90826.92
+6 3 276 86585.28
+7 1 2 233151.00
+7 2 277 88560.00
+
+Q12 • 18 lignes (extrait limité à 5)
+Mois Nouveaux
+---- --------
+2024-01-31 3641
+2024-02-29 1939
+2024-03-31 1132
+2024-04-30 627
+2024-05-31 559
+
+Q13 • 1 lignes (extrait limité à 5)
+Recommandes JoursMoyens
+----------- -----------
+79700 66.38
+
+Q14 • 5 lignes (extrait limité à 5)
+Ville Colis Commandes
+----- ----- ---------
+Tanger 18721 17681
+Casablanca 18718 17679
+Marrakech 18710 17670
+Agadir 18709 17669
+Rabat 17683 16701
+
+Q15 • 6 lignes (extrait limité à 5)
+Statut Commandes ValeurPaniers
+------ --------- -------------
+LIVREE 86400 100320093.71
+ANNULEE 9600 10009127.45
+PREPAREE 1000 1049664.02
+ATTENTE 1000 1330832.04
+PAYEE 1000 1148852.43
+
+Q16 • 2 lignes (extrait limité à 5)
+EtatAvantAnnulation Annulations
+------------------- -----------
+ATTENTE 6400
+PAYEE 3200
+
+Q17 • 24 lignes (extrait limité à 5)
+Mois Entrees Sorties Net
+---- ------- ------- ---
+2024-01-31 4537863.87 142257.06 4395606.81
+2024-02-29 4217147.62 138994.93 4078152.69
+2024-03-31 4496194.65 141812.25 4354382.40
+2024-04-30 4370933.52 146599.20 4224334.32
+2024-05-31 4488408.57 139431.69 4348976.88
+
+Q18 • 1 lignes (extrait limité à 5)
+Reprises
+--------
+8418
+
+Q19 • 2 lignes (extrait limité à 5)
+Versements Dossiers EncaisseAvantRemboursement
+---------- -------- --------------------------
+1 79372 91815500.94
+2 13228 15302706.41
+
+Q20 • 25 lignes (extrait limité à 5)
+Nom Unites ValeurHT
+--- ------ --------
+Pochettes 10520 3124332.00
+Carnets 10680 3085276.00
+Cerfs-volants 10455 3048797.00
+Tapis 10440 3039412.00
+Stylos 10360 2961940.00
+
+Q21 • 15 lignes (extrait limité à 5)
+Reference ModifieLe Ancien Nouveau HaussePct
+--------- --------- ------ ------- ---------
+AT-1970 2025-01-01 00:00:00 17.90 20.90 16.76
+AT-1110 2025-01-01 00:00:00 19.90 22.90 15.08
+AT-0250 2025-01-01 00:00:00 21.90 24.90 13.70
+AT-1360 2025-01-01 00:00:00 24.90 27.90 12.05
+AT-0500 2025-01-01 00:00:00 26.90 29.90 11.15
+
+Q22 • 2 lignes (extrait limité à 5)
+TVA HT Taxe TTC
+--- -- ---- ---
+10.00 11725948.70 1172594.87 12898543.57
+20.00 75739649.20 15147929.84 90887579.04
+
+Q23 • 10 lignes (extrait limité à 5)
+ProduitA ProduitB Paniers
+-------- -------- -------
+328 1971 77
+869 1186 77
+919 1236 77
+119 436 76
+231 1874 76
+
+Q24 • 847 lignes (extrait limité à 5)
+Transporteur Suivi CommandeId ExpedieLe
+------------ ----- ---------- ---------
+Rif Colis SUIVI-96295-1 96295 2025-12-26 08:00:05
+Rif Colis SUIVI-96055-1 96055 2025-12-26 08:04:05
+Atlas Express SUIVI-96780-1 96780 2025-12-26 08:07:00
+Atlas Express SUIVI-96540-1 96540 2025-12-26 08:11:00
+Atlas Express SUIVI-96300-1 96300 2025-12-26 08:15:00
+
+Q25 • 1 lignes (extrait limité à 5)
+Incoherences
+------------
+0
+
+Q26 • 2 lignes (extrait limité à 5)
+Colis Commandes
+----- ---------
+1 82259
+2 5141
+
+Q27 • 25 lignes (extrait limité à 5)
+CategorieId Categorie Offres Disponibles DisponibilitePct
+----------- --------- ------ ----------- ----------------
+30 Nappes 79 72 91.14
+6 Carnets 80 80 100.00
+7 Stylos 80 80 100.00
+8 Classeurs 80 80 100.00
+9 Trousses 80 80 100.00
+
+Q28 • 1 lignes (extrait limité à 5)
+Dossiers SoldeOuvert
+-------- -----------
+1000 1330832.04

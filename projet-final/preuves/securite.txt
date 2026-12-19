@@ -1,0 +1,21 @@
+﻿uSite : 5 interfaces autorisees, lecture directe Client refusee (229)
+Reference Nom
+--------- ---
+AT-0001 Carnets · Sable 1
+Commande applicative autorisee, essai annule
+Preparation refusee au site (229)
+uCatalogue : 5 interfaces autorisees, lecture directe Client refusee (229)
+uLogistique : 6 interfaces autorisees, lecture directe Client refusee (229)
+Reference Stock
+--------- -----
+AT-0001 71
+uSupport : 4 interfaces autorisees, lecture directe Client refusee (229)
+ClientId Nom Email CommandeId CommandeLe Statut TotalTTC NetPaye
+-------- --- ----- ---------- ---------- ------ -------- -------
+1 Anas Idrissi client1@example.invalid 1 2024-06-12 08:02:59 LIVREE 44.64 44.64
+uComptabilite : 3 interfaces autorisees, lecture directe Client refusee (229)
+EmailMasque
+-----------
+cXXX@XXXX.com
+uDirection : 1 interfaces autorisees, lecture directe Client refusee (229)
+uPrestataire : 1 interfaces autorisees, lecture directe Client refusee (229)
