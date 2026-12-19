@@ -81,3 +81,9 @@ Le sujet provient du chapitre 6 du cours de N. Kerzazi, pages 210 à 219. Les do
 ## Tableau de bord
 
 Après extraction de l’archive, ouvrir [index.html](docs/interface/index.html) dans un navigateur. Cette interface hors ligne présente un instantané des vues SQL vVentes et vStocks et des résultats de la démonstration. Elle ne se connecte pas au serveur.
+
+![Onglet Ventes : chiffre d’affaires, commandes, panier moyen et ventes mensuelles 2024–2025](docs/interface/ventes.png)
+
+![Onglet Stock : références sous le seuil, ruptures et priorités de réapprovisionnement](docs/interface/stock.png)
+
+![Onglet Démonstration : recette SQL Server et lectures logiques avant et après optimisation](docs/interface/recette.png)
