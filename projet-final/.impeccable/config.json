@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/interface/index.html"
+        ],
+        "createdAt": "2026-12-19T14:36:35.193Z",
+        "reason": "Claude triage: .table-scroll wrapper border meets th background, but cell text is inset 14px (10px mobile); verified in render"
+      }
+    ]
+  }
+}
