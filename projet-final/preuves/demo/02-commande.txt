@@ -1,0 +1,30 @@
+﻿RG14 OK - 36,11 MAD
+RG30 OK - alerte stricte
+RG11 OK - deux prix modifies
+RG05 OK - tarif initial conserve
+RG15 OK - refus sans effet
+RG16 OK - solde 26,11
+RG20 OK - cloture au second colis
+RG10 OK - deux colis
+Ancien Nouveau ModifieLe Auteur
+------ ------- --------- ------
+NULL ATTENTE 2026-12-19 14:25:12 dbo
+ATTENTE PAYEE 2026-12-19 14:25:12 dbo
+PAYEE PREPAREE 2026-12-19 14:25:12 dbo
+PREPAREE EXPEDIEE 2026-12-19 14:25:12 dbo
+EXPEDIEE LIVREE 2026-12-19 14:25:12 dbo
+RG08 OK - quatre mouvements
+Id CommandeLe Statut TotalTTC NetPaye
+-- ---------- ------ -------- -------
+100008 2026-12-19 14:25:12 LIVREE 36.11 31.11
+CommandeId Ancien Nouveau ModifieLe
+---------- ------ ------- ---------
+100008 NULL ATTENTE 2026-12-19 14:25:12
+100008 ATTENTE PAYEE 2026-12-19 14:25:12
+100008 PAYEE PREPAREE 2026-12-19 14:25:12
+100008 PREPAREE EXPEDIEE 2026-12-19 14:25:12
+100008 EXPEDIEE LIVREE 2026-12-19 14:25:12
+CommandeId Transporteur Suivi ExpedieLe LivreLe
+---------- ------------ ----- --------- -------
+100008 Atlas Express DEMO-1 2026-12-19 14:25:12 2026-12-19 14:25:12
+100008 Atlas Express DEMO-2 2026-12-19 14:25:12 2026-12-19 14:25:12

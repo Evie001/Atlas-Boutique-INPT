@@ -1,0 +1,32 @@
+﻿Changed database context to 'master'.
+Bases temporaires : AtlasIncident_360B6E75CCBE43948619EE6459187A06 / AtlasRetour_360B6E75CCBE43948619EE6459187A06
+[sauvegardes]/AtlasCopie_360B6E75CCBE43948619EE6459187A06.bak
+[sauvegardes]/AtlasIncident_360B6E75CCBE43948619EE6459187A06.bak
+[sauvegardes]/AtlasIncident_360B6E75CCBE43948619EE6459187A06.trn
+Processed 784 pages for database 'AtlasBoutique', file 'Atlas_Primary' on file 1.
+Processed 11864 pages for database 'AtlasBoutique', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasBoutique', file 'Atlas_Log' on file 1.
+BACKUP DATABASE successfully processed 12649 pages in 0.456 seconds (216.697 MB/sec).
+Processed 784 pages for database 'AtlasIncident_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Primary' on file 1.
+Processed 11864 pages for database 'AtlasIncident_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasIncident_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Log' on file 1.
+RESTORE DATABASE successfully processed 12649 pages in 3.651 seconds (27.064 MB/sec).
+Processed 800 pages for database 'AtlasIncident_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Primary' on file 1.
+Processed 11864 pages for database 'AtlasIncident_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasIncident_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Log' on file 1.
+BACKUP DATABASE successfully processed 12665 pages in 0.490 seconds (201.916 MB/sec).
+The backup set on file 1 is valid.
+Processed 12 pages for database 'AtlasIncident_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Log' on file 1.
+BACKUP LOG successfully processed 12 pages in 0.010 seconds (9.375 MB/sec).
+Processed 800 pages for database 'AtlasRetour_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Primary' on file 1.
+Processed 11864 pages for database 'AtlasRetour_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Data' on file 1.
+Processed 1 pages for database 'AtlasRetour_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Log' on file 1.
+RESTORE DATABASE successfully processed 12665 pages in 4.551 seconds (21.740 MB/sec).
+Processed 0 pages for database 'AtlasRetour_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Primary' on file 1.
+Processed 0 pages for database 'AtlasRetour_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Data' on file 1.
+Processed 12 pages for database 'AtlasRetour_360B6E75CCBE43948619EE6459187A06', file 'Atlas_Log' on file 1.
+RESTORE LOG successfully processed 12 pages in 0.013 seconds (7.211 MB/sec).
+CibleLocale Avant ApresSuppression ApresReprise SommeControle Reprise_ms
+----------- ----- ---------------- ------------ ------------- ----------
+2026-12-19 06:25:33.460 3 1 3 600 6264
+OK : deux lignes récupérées, copies retirées. Les trois sauvegardes restent disponibles.

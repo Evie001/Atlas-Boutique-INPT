@@ -1,0 +1,7 @@
+﻿SessionA Produit Commande Stock ReservationUTC
+-------- ------- -------- ----- --------------
+74 81 100010 0 2026-12-19 14:25:12.9255693
+Stock Erreur AttenteB_ms
+----- ------ -----------
+0 51003 4009
+RG06 OK : une seule vente, puis annulation de la commande de test et stock restitue.

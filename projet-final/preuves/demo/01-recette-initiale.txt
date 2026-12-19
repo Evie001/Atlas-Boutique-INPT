@@ -1,0 +1,73 @@
+﻿Changed database context to 'master'.
+Changed database context to 'AtlasRecettefab799b4'.
+Import validé : 100 000 commandes et 300 000 lignes.
+Clients
+-------
+10000
+Categories
+----------
+30
+Produits
+--------
+2000
+Commandes
+---------
+100000
+Lignes
+------
+300000
+Paiements
+---------
+118118
+Colis
+-----
+92541
+Statut Effectif
+------ --------
+ANNULEE 9600
+ATTENTE 1000
+EXPEDIEE 1000
+LIVREE 86400
+PAYEE 1000
+PREPAREE 1000
+CA_TTC Ventes
+------ ------
+103786122.61 89400
+OK - jeu initial, rapprochement des paiements et index de cles etrangeres
+Changed database context to 'master'.
+Changed database context to 'AtlasRecettefab799b4'.
+Historique déjà chargé. Aucune donnée remplacée.
+Clients
+-------
+10000
+Categories
+----------
+30
+Produits
+--------
+2000
+Commandes
+---------
+100000
+Lignes
+------
+300000
+Paiements
+---------
+118118
+Colis
+-----
+92541
+Statut Effectif
+------ --------
+ANNULEE 9600
+ATTENTE 1000
+EXPEDIEE 1000
+LIVREE 86400
+PAYEE 1000
+PREPAREE 1000
+CA_TTC Ventes
+------ ------
+103786122.61 89400
+OK - jeu initial, rapprochement des paiements et index de cles etrangeres
+Changed database context to 'master'.

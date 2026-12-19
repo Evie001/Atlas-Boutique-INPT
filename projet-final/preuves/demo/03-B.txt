@@ -1,0 +1,3 @@
+﻿SessionB Refus Motif
+-------- ----- -----
+75 51003 Produit retiré, inconnu ou stock insuffisant. Panier annulé.

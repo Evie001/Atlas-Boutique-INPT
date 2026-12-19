@@ -1,0 +1,40 @@
+﻿Changed database context to 'AtlasBoutique'.
+actual_state_desc readonly_reason current_storage_size_mb max_storage_size_mb Diagnostic
+----------------- --------------- ----------------------- ------------------- ----------
+READ_WRITE 0 1 128 OK
+query_id Nb24h Moy_ms Pages_moy NbReference Base_ms Base_pages Diagnostic
+-------- ----- ------ --------- ----------- ------- ---------- ----------
+62 2 4721.3999999999996 170856.0 NULL NULL NULL Échantillon limité
+175 2 3599.1900000000001 888698.0 NULL NULL NULL Échantillon limité
+17 1 6140.8000000000002 683.0 NULL NULL NULL Échantillon limité
+14 1 6033.3900000000003 855539.0 NULL NULL NULL Échantillon limité
+24 1 5444.0100000000002 1034739.0 NULL NULL NULL Échantillon limité
+77 8 507.67000000000002 15.6 NULL NULL NULL Échantillon limité
+182 8 494.55000000000001 28.300000000000001 NULL NULL NULL Échantillon limité
+22 1 3374.8899999999999 644031.0 NULL NULL NULL Échantillon limité
+21 1 3334.3499999999999 634066.0 NULL NULL NULL Échantillon limité
+23 1 3303.9400000000001 540271.0 NULL NULL NULL Échantillon limité
+68 2 1009.22 399620.0 NULL NULL NULL Échantillon limité
+67 2 829.64999999999998 4023.0 NULL NULL NULL Échantillon limité
+47 1 1034.1099999999999 2133.0 NULL NULL NULL Échantillon limité
+173 2 487.06999999999999 2133.0 NULL NULL NULL Échantillon limité
+34 1 793.57000000000005 22270.0 NULL NULL NULL Échantillon limité
+Fichier Taille_Mo LibreInterne_Mo
+------- --------- ---------------
+Atlas_Primary 64.000000 58.062500
+Atlas_Data 256.000000 163.625000
+Journal_pct Diagnostic Attente
+----------- ---------- -------
+5.28 OK NOTHING
+type_sauv derniere limite_min Diagnostic
+--------- -------- ---------- ----------
+D NULL 10200 Absente
+I NULL 2940 Absente
+L NULL 15 Absente
+name enabled run_date run_time Duree_HHMMSS Etat
+---- ------- -------- -------- ------------ ----
+SessionXE Etat
+--------- ----
+AtlasBoutique_Fichiers_7 Inactive
+InstantUTC Fichier Variation_Ko Duree_us
+---------- ------- ------------ --------

@@ -4,6 +4,8 @@
 Administration des bases de données • Projet intégré A • Microsoft SQL Server  
 Anass Hsaini · El Kabli Mazine Mohammed · Maroua Atmani · Safae Ouhssain
 
+**[Résultats des sept étapes de démonstration](preuves/demo/README.md)** · Reprise en 6,264 s et travail SQL Server Agent réussi.
+
 Une boutique réserve toutes les lignes d’un panier à leur prix d’achat, encaisse en plusieurs fois et suit les colis jusqu’à la dernière réception. L’exercice couvre le cycle complet, les habilitations et la reprise après incident.
 
 ## Installation rapide
@@ -54,7 +56,7 @@ Les scénarios utilisent des bases de secours à noms uniques. Seules les copies
 - Les utilisateurs de recette sont sans login. Pour une intégration Windows, contrôler les privilèges hérités et paramétrer le groupe dédié dans `sql/99_tests/connexion_windows.sql`. Le script ne fait rien tant que le groupe reste NULL.
 - Le lot 12 affiche par défaut les cinq travaux. L’installation nécessite SQL Server Agent, un opérateur et Database Mail configurés. Les horaires restent désactivés après installation. Suivre le manuel 10 avant mise en service, notamment pour la première complète.
 - Le lot 13 consulte Query Store, les fichiers, les sauvegardes et les travaux. Le démarrage de la session Extended Events nécessite @Activer = 1. La surveillance cible uniquement la base du projet.
-- Pendant la recette, SQL Server Agent était arrêté. Les définitions ont été testées dans une transaction annulée et la session Extended Events a été testée temporairement. Les notifications et l’historique d’un travail exécuté par Agent nécessitent une instance active. Le script facultatif `sql/99_tests/job_demo.sql` crée et lance un contrôle manuel sans planification sur une telle instance.
+- Pendant la recette, SQL Server Agent était arrêté. Les définitions ont été testées dans une transaction annulée et la session Extended Events a été testée temporairement. Lors de la seconde démonstration, Agent a été démarré temporairement et le travail manuel a réussi. Les notifications et les horaires automatiques restent à tester. Le script facultatif `sql/99_tests/job_demo.sql` crée et lance un contrôle manuel sans planification sur une telle instance.
 
 ## Guide des livrables
 

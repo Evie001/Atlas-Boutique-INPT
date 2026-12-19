@@ -1,0 +1,7 @@
+Changed database context to 'msdb'.
+Job 'AtlasBoutique - Controle oral' started successfully.
+run_date run_time run_duration run_status message
+-------- -------- ------------ ---------- -------
+20261219 62613 0 1 Executed as user: NT SERVICE\SQLSERVERAGENT. The step succeeded.
+20261219 62613 0 1 The job succeeded.  The Job was invoked by User [compte local].  The last step to run was step 1 (Verifier les lignes).
+
