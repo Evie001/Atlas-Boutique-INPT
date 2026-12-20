@@ -2,7 +2,7 @@
 
 Projet intégré d’administration des bases de données SQL Server · INPT · AMOA · INE 1
 
-Anass Hsaini · El Kabli Mazine Mohammed · Maroua Atmani · Safae Ouhssain
+Anass Hsaini · El Kabli Mazin Mohammed · Maroua Atmani · Safae Ouhssain
 
 **[Résultats des sept étapes de démonstration](projet-final/preuves/demo/README.md)** · Reprise en 6,264 s et travail SQL Server Agent réussi.
 
